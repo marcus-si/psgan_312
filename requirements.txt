@@ -1,0 +1,11 @@
+torch==2.2.2
+torchvision==0.17.2
+pillow==11.3.0
+fire==0.7.1
+numpy==1.26.4
+fvcore==0.1.5.post20221221
+torchgpipe==0.0.7
+matplotlib==3.10.7
+opencv-python==4.11.0.86
+requests==2.32.5
+dlib==20.0.0
